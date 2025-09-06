@@ -1,0 +1,244 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <tab name="Init" type="InitTab" active="false" scrollx="20" scrolly="0" scale="0.9"></tab>
+  <tab name="main" type="CommonTab" active="false" scrollx="-11.463141912511958" scrolly="-36.320058021470516" scale="0.6644843374080293">
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="1Nx}5Q,L%,vgUw/nlV#|" inline="false" x="-10" y="-10">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="}k%)ELa_RokkUOm,8AL6">
+          <field name="FIELDNAME">sphereblack</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="u_1eIV%Oo$+{WEY%IEW8">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="#*]RN0V8J$0nkmv/p6MO">
+              <field name="FIELDNAME">paint_black</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="Nv:k^pq@{r6LX}e^3.r7">
+              <field name="FIELDNAME">metalstand</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="R%/QGTIY*{uS-402XiEa" inline="false" x="13" y="149">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="k8.92eqfu~SS~NpI}0]~">
+          <field name="FIELDNAME">spherechrome</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="K)5Tj3X_!NLW%3(36JyG">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="_rI.Vl?GWwSmc:iq6Bbo">
+              <field name="FIELDNAME">chrome</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="[-=IXvA}l}(8XtMD.{dP">
+              <field name="FIELDNAME">metalstand</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="@qvoV#SHi[5R[00zek|g" inline="false" x="10" y="250">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="D^ibpq+g]BKwOp#GvGde">
+          <field name="FIELDNAME">spherewhite</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="assignMaterial" id="i$,|bpbPblC:oy}(Md8o">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" usematerialindex="false"></mutation>
+          <value name="VALUE2">
+            <shadow type="materialList" id="?w|(;a!Bf/^L8%r1N!-m">
+              <field name="FIELDNAME">sphere_white</field>
+            </shadow>
+          </value>
+          <value name="VALUE1">
+            <shadow type="objectList" id="jNWXY-BltNtaVQvlbZC8">
+              <field name="FIELDNAME">metalstand</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="b}VeYa7J[E0qz8oGicej" inline="false" x="10" y="410">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="0eyFhWB*;0R]6%Kjnx6f">
+          <field name="FIELDNAME">slab1</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="replaceTexture" id="=g0EU8p~Ybc5tISI`+6~">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" enabledoslot="false" flextexinput="false" notexsharing="false"></mutation>
+          <field name="OLD_TEX_NAME">wood_basecolor_1.jpg</field>
+          <value name="MATERIAL">
+            <shadow type="materialList" id="CT`vuqFtSzx{5EBZm;v~">
+              <field name="FIELDNAME">woodmaterial0</field>
+            </shadow>
+          </value>
+          <value name="NEW_TEX_URL">
+            <shadow type="text" id="aL!b,gR5Zxr;=Bx8;2Le">
+              <field name="TEXT">./wood_basecolor_1.jpg</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="bk%Wn_Y4y9owcul$S0)m" inline="false" x="10" y="590">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="7?.{!,G_@ybv`lPZ_S(u">
+          <field name="FIELDNAME">slab2</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="replaceTexture" id="@Xh?=!+jgD`D/Aykp}uu">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" enabledoslot="false" flextexinput="false" notexsharing="false"></mutation>
+          <field name="OLD_TEX_NAME">wood_basecolor_1.jpg</field>
+          <value name="MATERIAL">
+            <shadow type="materialList" id="Ae#SDq9wN9JVtzcSaigb">
+              <field name="FIELDNAME">woodmaterial0</field>
+            </shadow>
+          </value>
+          <value name="NEW_TEX_URL">
+            <shadow type="text" id=";FDu10dz2,yn)+lip(m~">
+              <field name="TEXT">./wood_basecolor_2.jpg</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id="]4-q3#Qwvn%2U29G+c~{" inline="false" x="30" y="710">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="lyG{x/n%7Cj)^;7+8q~t">
+          <field name="FIELDNAME">slab3</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="replaceTexture" id=".NmFR8aMuZpOdi|VOe$a">
+          <mutation xmlns="http://www.w3.org/1999/xhtml" enabledoslot="false" flextexinput="false" notexsharing="false"></mutation>
+          <field name="OLD_TEX_NAME">wood_basecolor_1.jpg</field>
+          <value name="MATERIAL">
+            <shadow type="materialList" id="-0ZG-pMrj5yb[JeUzo?c">
+              <field name="FIELDNAME">woodmaterial0</field>
+            </shadow>
+          </value>
+          <value name="NEW_TEX_URL">
+            <shadow type="text" id=".wQmy%*w3E4vEjuilof:">
+              <field name="TEXT">./wood_basecolor_3.jpg</field>
+            </shadow>
+          </value>
+        </block>
+      </statement>
+    </block>
+  </tab>
+  <tab name="animation" type="CommonTab" active="true" scrollx="0" scrolly="5.684341886080802e-14" scale="0.9">
+    <variables xmlns="https://developers.google.com/blockly/xml">
+      <variable id="p@ZgZ,QEN/aT73y`yAs8">status</variable>
+    </variables>
+    <block xmlns="https://developers.google.com/blockly/xml" type="variables_set" id="5JQ$1y@]xG1Zel;_$H4/" x="30" y="50">
+      <field name="VAR" id="p@ZgZ,QEN/aT73y`yAs8">status</field>
+      <value name="VALUE">
+        <block type="text" id="oYq6$t^7Fp/N}r(cz,T1">
+          <field name="TEXT">closed</field>
+        </block>
+      </value>
+    </block>
+    <block xmlns="https://developers.google.com/blockly/xml" type="whenClicked" id=")]FyO@o|SB+K}ErDduz_" inline="false" x="30" y="170">
+      <mutation xmlns="http://www.w3.org/1999/xhtml" adveventoptions="false" enableifmissed="false" useid="false"></mutation>
+      <field name="X_RAY">FALSE</field>
+      <field name="DOUBLE_CLICK">FALSE</field>
+      <field name="LEFT_BUTTON">TRUE</field>
+      <field name="MIDDLE_BUTTON">TRUE</field>
+      <field name="RIGHT_BUTTON">TRUE</field>
+      <value name="VALUE">
+        <shadow type="objectList" id="w}iHP+J9d#)`Q?3yl=jn">
+          <field name="FIELDNAME">drawer</field>
+        </shadow>
+      </value>
+      <statement name="DO">
+        <block type="controls_if" id="KkyW.BCk+FovOIfaa(O~">
+          <value name="IF0">
+            <block type="logic_compare" id="u@})B`sgdJPN^GlkpCZ9">
+              <field name="OP">EQ</field>
+              <value name="A">
+                <block type="variables_get" id="x9*+nw-2pQ6CA|5gGOo3">
+                  <field name="VAR" id="p@ZgZ,QEN/aT73y`yAs8">status</field>
+                </block>
+              </value>
+              <value name="B">
+                <block type="text" id="%(a{=hfaC65?E~W9V.==">
+                  <field name="TEXT">closed</field>
+                </block>
+              </value>
+            </block>
+          </value>
+          <statement name="DO0">
+            <block type="playAnimationAdv" id="r6nS]_^6?k=~i3XZ_2?S">
+              <mutation xmlns="http://www.w3.org/1999/xhtml" advplaybackoptions="false" enablewhenfinished="true"></mutation>
+              <field name="REVERSED">FALSE</field>
+              <field name="LOOP">LoopOnce</field>
+              <value name="VALUE">
+                <shadow type="animationList" id="O-5DE}YplWs-(|U[+@jI">
+                  <field name="FIELDNAME">drawer</field>
+                </shadow>
+              </value>
+              <statement name="DO">
+                <block type="variables_set" id="]U{@bs4MLYB-D3uy+PiE">
+                  <field name="VAR" id="p@ZgZ,QEN/aT73y`yAs8">status</field>
+                  <value name="VALUE">
+                    <block type="text" id="HD(k4tBUAO!hWd$Q5#fn">
+                      <field name="TEXT">open</field>
+                    </block>
+                  </value>
+                </block>
+              </statement>
+            </block>
+          </statement>
+        </block>
+      </statement>
+    </block>
+  </tab>
+  <editorsettings viewport-x="649.7999450683594" viewport-y="48.9999885559082" viewport-w="300" viewport-h="347.5" viewport-hidden="false" toolbox-library-mode="false" toolbox-minimized-mode="false"></editorsettings>
+</xml>
